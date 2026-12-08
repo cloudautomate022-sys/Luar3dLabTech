@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0E1116">
+  <title>Luar3dLab — Discontinued &amp; Custom 3D-Printed Parts for Auto Repair Shops</title>
+  <meta name="description" id="meta-description" content="Custom 3D-printed polymer parts for auto repair shops, mechanical garages, motorsport workshops and maintenance teams. Discontinued clips, brackets, sensor mounts and one-off parts in PETG, ASA, PA and TPU. Villasanta (MB).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Luar3dLab — Discontinued &amp; Custom 3D-Printed Parts for Auto Repair Shops">
+  <meta property="og:description" content="Discontinued clips, brackets, sensor mounts and one-off polymer components for workshops. Reverse-engineered from a broken part, photo or CAD file. Villasanta (MB).">
+  <meta property="og:image" content="./assets/custom-screw-handles.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="./i18n/en.js" defer></script>
+  <script src="./i18n/it.js" defer></script>
+  <script src="./i18n/es.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24">
+      <path d="M20.2 11.7a8.3 8.3 0 0 1-12.3 7.3L3.3 20.2l1.2-4.5a8.3 8.3 0 1 1 15.7-4Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M8.4 7.8c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.3 0 .5-.1.7l-.7.8c-.2.2-.2.4-.1.6.5 1 1.4 1.9 2.4 2.4.2.1.4.1.6-.1l.8-.8c.2-.2.4-.2.7-.1l1.8.8c.3.1.4.3.4.5v.5c0 .3-.1.7-.5 1-.5.4-1.2.6-2 .6-2.9 0-6.2-3.3-6.2-6.2 0-.8.2-1.5.7-2.1Z" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-warning" viewBox="0 0 24 24">
+      <path d="M12 3.5 21 20H3L12 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M12 9v4.5M12 17v.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12.5 5 5L20 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M16 8V4H4v12h4" fill="none" stroke="currentColor" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="i-external" viewBox="0 0 24 24">
+      <path d="M14 4h6v6M20 4l-9 9M18 14v5H5V6h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+    </symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24">
+      <path d="M8 4.5h8v4.2c0 3-2 5.1-4 5.1s-4-2.1-4-5.1V4.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M9.5 13.5v3.2a2.5 2.5 0 0 0 5 0v-3.2M7 20.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-bracket" viewBox="0 0 24 24">
+      <path d="M5 3.5h5v11h9v6H5v-17Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <circle cx="7.5" cy="6.5" r="1.3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+      <circle cx="16" cy="17" r="1.3" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    </symbol>
+    <symbol id="i-sensor" viewBox="0 0 24 24">
+      <circle cx="12" cy="11" r="4.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M12 2.8v3.6M12 15.7v3.6M3.8 11h3.6M16.7 11h3.6M7 20.5h10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="12" cy="11" r="1.3" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-duct" viewBox="0 0 24 24">
+      <path d="M3.5 7.5h9.8c4 0 7.2 1.6 7.2 4.5s-3.2 4.5-7.2 4.5H3.5V7.5Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <ellipse cx="3.5" cy="11.5" rx="1.8" ry="4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M8 9.4h5.6M8 13.6h5.6" fill="none" stroke="currentColor" stroke-width="1.3"/>
+    </symbol>
+    <symbol id="i-cable" viewBox="0 0 24 24">
+      <path d="M4 6.5h6.5c2.5 0 2.5 5 0 5H7c-2.5 0-2.5 5 0 5h9.5c2.5 0 2.5-5 0-5H13" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M18.5 3v3.5M20.5 8.5h-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24">
+      <path d="M4.5 9.5h15v8h-15v-8Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M7 9.5V7a5 5 0 0 1 10 0v2.5M8 17.5v2M16 17.5v2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-jig" viewBox="0 0 24 24">
+      <path d="M4 4h16v16H4V4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-dasharray="2 3"/>
+      <path d="M8 8h8v8H8V8Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M12 2v4M12 18v4M2 12h4M18 12h4" fill="none" stroke="currentColor" stroke-width="1.4"/>
+    </symbol>
+    <symbol id="i-engine" viewBox="0 0 24 24">
+      <path d="M4 9h3V6h7v3h3l3 3v5h-3v2H8v-2H4V9Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M9 9V7.5h4V9M2 12h2M18 12h4M10 17v3M14 17v3" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Luar3dLab — back to top" data-i18n-aria="a11y.brandHome">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none">
+            <path d="M17 3.5 29 10.5v13L17 30.5 5 23.5v-13L17 3.5Z" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+            <path d="M17 3.5v13l12 7M17 16.5l-12 7M17 16.5v14" stroke="#E03131" stroke-width="1.3"/>
+            <circle cx="17" cy="16.5" r="1.8" fill="#E03131"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Luar<span>3d</span>Lab</span>
+          <span class="brand-sub" data-i18n="brand.division">Tech division</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary" data-i18n-aria="a11y.primaryNav">
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#examples" data-i18n="nav.examples">Examples</a>
+        <a href="#process" data-i18n="nav.process">Process</a>
+        <a href="#quote" data-i18n="nav.quote">Quote</a>
+        <a class="button button-primary nav-cta" href="#quote">
+          <span data-i18n="nav.cta">Request a quote</span>
+          <svg aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" data-lang-switcher role="group" aria-label="Language" data-i18n-aria="a11y.langGroup">
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" aria-label="English" data-i18n-aria="lang.en">EN</button>
+          <button type="button" class="lang-btn" data-lang="it" aria-pressed="false" aria-label="Italiano" data-i18n-aria="lang.it">IT</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español" data-i18n-aria="lang.es">ES</button>
+        </div>
+        <a class="button button-sm header-cta" href="#quote" data-i18n="nav.cta">Request a quote</a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="Open menu" data-i18n-aria="nav.menu">
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Villasanta MB · Polymer components for workshops</span></p>
+            <h1 id="hero-title">
+              <span data-i18n="hero.titleLead">Discontinued plastic parts.</span>
+              <span class="hero-title-accent" data-i18n="hero.titleAccent">Printed before the next job.</span>
+            </h1>
+            <p class="hero-company" data-i18n="brand.company">A CloudAutomate Company</p>
+            <p class="hero-sub" data-i18n="hero.subtitle">For auto repair shops, mechanical garages and motorsport workshops: send a broken part, a photo with measurements or a CAD file. We reverse-engineer hard-to-find clips, brackets, mounts and one-off plastic components in engineering polymers.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#quote">
+                <span data-i18n="hero.ctaPrimary">Send a part</span>
+                <svg aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </a>
+              <a class="button button-ghost" href="#examples" data-i18n="hero.ctaSecondary">See examples</a>
+            </div>
+            <p class="hero-meta mono">
+              <span data-i18n="hero.meta1">No minimum order</span>
+              <span class="meta-sep" aria-hidden="true"></span>
+              <span data-i18n="hero.meta2">Villasanta MB · local pickup by appointment</span>
+              <span class="meta-sep" aria-hidden="true"></span>
+              <span data-i18n="hero.meta3">Replies in EN / IT / ES</span>
+            </p>
+          </div>
+
+          <aside class="instrument" aria-hidden="true">
+            <div class="instrument-bar mono">
+              <span>L3D // <span data-i18n="hero.instrument.partView">PART VIEW</span></span>
+              <span>REV 03</span>
+            </div>
+            <div class="instrument-canvas">
+              <svg class="instrument-svg" viewBox="0 0 480 430" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="instrumentGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M24 0H0V24" stroke="#9AA4B2" stroke-opacity=".07" stroke-width="1"/>
+                  </pattern>
+                  <radialGradient id="knobTop" cx="38%" cy="27%" r="76%">
+                    <stop offset="0" stop-color="#FF6464"/>
+                    <stop offset=".38" stop-color="#E03131"/>
+                    <stop offset=".8" stop-color="#B92323"/>
+                    <stop offset="1" stop-color="#8C1717"/>
+                  </radialGradient>
+                  <linearGradient id="knobSide" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#7C1414"/>
+                    <stop offset=".5" stop-color="#5C0E0E"/>
+                    <stop offset="1" stop-color="#420A0A"/>
+                  </linearGradient>
+                  <radialGradient id="metalTop" cx="34%" cy="30%" r="72%">
+                    <stop offset="0" stop-color="#F7F9FB"/>
+                    <stop offset=".4" stop-color="#C4CBD3"/>
+                    <stop offset=".74" stop-color="#7B8591"/>
+                    <stop offset="1" stop-color="#4A525D"/>
+                  </radialGradient>
+                  <filter id="knobShadow" x="-60%" y="-60%" width="220%" height="240%">
+                    <feDropShadow dx="0" dy="18" stdDeviation="12" flood-color="#000" flood-opacity=".68"/>
+                  </filter>
+                </defs>
+                <rect width="480" height="430" fill="url(#instrumentGrid)" opacity=".8"/>
+                <path d="M0 215h480M240 0v430" stroke="#9AA4B2" stroke-opacity=".12" stroke-dasharray="2 5"/>
+                <circle cx="240" cy="196" r="151" stroke="#9AA4B2" stroke-opacity=".18" stroke-dasharray="3 6"/>
+                <circle cx="240" cy="196" r="132" stroke="#E03131" stroke-opacity=".18" stroke-dasharray="1 7"/>
+                <path d="M55 45h22M55 45v22M425 45h-22M425 45v22M55 385h22M55 385v-22M425 385h-22M425 385v-22" stroke="#E03131" stroke-opacity=".65"/>
+                <g filter="url(#knobShadow)">
+                  <circle cx="240" cy="212" r="101" fill="url(#knobSide)"/>
+                  <circle cx="240" cy="196" r="101" fill="url(#knobTop)" stroke="#7B1414"/>
+                  <g stroke="#8C1717" stroke-opacity=".6" stroke-width="2.2">
+                    <path d="M240 95v36M311 125l-25 26M341 196h-36M311 267l-25-26M240 297v-36M169 267l25-26M139 196h36M169 125l25 26"/>
+                  </g>
+                  <circle cx="240" cy="196" r="94" stroke="#FF8F8F" stroke-opacity=".36" stroke-width="1.5"/>
+                  <ellipse cx="207" cy="157" rx="44" ry="25" fill="#FF9A9A" opacity=".22" transform="rotate(-35 207 157)"/>
+                  <circle cx="240" cy="196" r="35" fill="#727D89" stroke="#3F4752"/>
+                  <circle cx="240" cy="196" r="28" fill="url(#metalTop)" stroke="#3F4752"/>
+                  <circle cx="240" cy="196" r="17" fill="#161B22" stroke="#8E97A2"/>
+                  <path d="M240 188v16M232 196h16" stroke="#5E6874" stroke-width="1.5"/>
+                </g>
+                <path d="M140 350v-9M340 350v-9M140 345h200" stroke="#9AA4B2" stroke-opacity=".6"/>
+                <path d="m143 345 7-4v8l-7-4ZM337 345l-7-4v8l7-4Z" fill="#9AA4B2" fill-opacity=".6"/>
+                <text x="240" y="368" text-anchor="middle" fill="#D7DEE7" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.5">Ø 34.0</text>
+                <path d="M380 120h9M380 272h9M384 120v152" stroke="#9AA4B2" stroke-opacity=".6"/>
+                <path d="m384 123-4 7h8l-4-7ZM384 269l-4-7h8l-4 7Z" fill="#9AA4B2" fill-opacity=".6"/>
+                <text x="395" y="200" fill="#D7DEE7" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.5" transform="rotate(90 395 200)">H 18.0</text>
+                <text x="240" y="410" text-anchor="middle" fill="#7F8A98" font-family="'JetBrains Mono', monospace" font-size="9" letter-spacing="2.2">SCALE 1:1 / TOL ±0.20</text>
+              </svg>
+            </div>
+            <div class="instrument-specs">
+              <div><span class="mono" data-i18n="hero.instrument.widthLabel">WIDTH</span><strong class="mono" data-i18n="hero.instrument.widthValue">17–45 mm</strong></div>
+              <div><span class="mono" data-i18n="hero.instrument.heightLabel">HEIGHT</span><strong class="mono" data-i18n="hero.instrument.heightValue">5–45 mm</strong></div>
+              <div><span class="mono" data-i18n="hero.instrument.holeLabel">SCREW HOLE</span><strong class="mono" data-i18n="hero.instrument.holeValue">3.0 mm</strong></div>
+              <div><span class="mono" data-i18n="hero.instrument.materialLabel">MATERIAL</span><strong class="mono" data-i18n="hero.instrument.materialValue">ASA</strong></div>
+            </div>
+            <div class="instrument-caption">
+              <span class="status-dot status-dot--small" aria-hidden="true"></span>
+              <span data-i18n="hero.instrument.caption">Reference geometry. Shaft fit verified before print.</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-strip">
+          <div class="strip-item">
+            <span class="strip-label mono" data-i18n="hero.strip.moqLabel">MOQ</span>
+            <div>
+              <strong data-i18n="hero.strip.moqValue">No minimum order</strong>
+              <span data-i18n="hero.strip.moqSub">One-offs and small batches</span>
+            </div>
+          </div>
+          <div class="strip-item">
+            <span class="strip-label mono" data-i18n="hero.strip.inputLabel">INPUT</span>
+            <div>
+              <strong data-i18n="hero.strip.inputValue">Reverse-engineering</strong>
+              <span data-i18n="hero.strip.inputSub">From broken parts, photos or CAD</span>
+            </div>
+          </div>
+          <div class="strip-item">
+            <span class="strip-label mono" data-i18n="hero.strip.polyLabel">POLYMERS</span>
+            <div>
+              <strong class="mono" data-i18n="hero.strip.polyValue">PETG · ASA · PA · TPU</strong>
+              <span data-i18n="hero.strip.polySub">Matched to heat, oil and load</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="capabilities" aria-labelledby="capabilities-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-kicker">
+            <span class="section-number mono">01</span>
+            <span data-i18n="cap.kicker">Any custom piece</span>
+          </div>
+          <div class="section-head-grid">
+            <h2 id="capabilities-title" data-i18n="cap.title">If it is plastic, discontinued or missing, it is a candidate.</h2>
+            <p class="section-lead" data-i18n="cap.lead">Knobs and fasteners are only the visible examples. The real brief is the part that stops a job: a cracked clip, an unavailable bracket, a sensor mount that no longer exists.</p>
+          </div>
+        </header>
+
+        <div class="parts-grid">
+          <article class="part-card" data-reveal style="--delay:0ms">
+            <div class="part-card-top"><span class="part-code mono">P-01</span><svg aria-hidden="true"><use href="#i-clip"></use></svg></div>
+            <h3 data-i18n="cap.p1.title">Clips &amp; retainers</h3>
+            <p data-i18n="cap.p1.desc">Trim clips, panel retainers, push-fit fasteners and bespoke locking features.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:60ms">
+            <div class="part-card-top"><span class="part-code mono">P-02</span><svg aria-hidden="true"><use href="#i-bracket"></use></svg></div>
+            <h3 data-i18n="cap.p2.title">Brackets &amp; mounts</h3>
+            <p data-i18n="cap.p2.desc">Small brackets, sensor mounts, module holders and equipment supports.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:120ms">
+            <div class="part-card-top"><span class="part-code mono">P-03</span><svg aria-hidden="true"><use href="#i-duct"></use></svg></div>
+            <h3 data-i18n="cap.p3.title">Duct adapters</h3>
+            <p data-i18n="cap.p3.desc">Intake, cooling and cabin-air adapters for discontinued or modified layouts.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:180ms">
+            <div class="part-card-top"><span class="part-code mono">P-04</span><svg aria-hidden="true"><use href="#i-cable"></use></svg></div>
+            <h3 data-i18n="cap.p4.title">Cable guides</h3>
+            <p data-i18n="cap.p4.desc">Routing clips, stand-offs and guides that keep looms clear of heat and moving parts.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:240ms">
+            <div class="part-card-top"><span class="part-code mono">P-05</span><svg aria-hidden="true"><use href="#i-cap"></use></svg></div>
+            <h3 data-i18n="cap.p5.title">Caps &amp; plugs</h3>
+            <p data-i18n="cap.p5.desc">Protective caps, masking plugs, inspection covers and one-off blanking pieces.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:300ms">
+            <div class="part-card-top"><span class="part-code mono">P-06</span><svg aria-hidden="true"><use href="#i-jig"></use></svg></div>
+            <h3 data-i18n="cap.p6.title">Alignment jigs</h3>
+            <p data-i18n="cap.p6.desc">Shop-made fixtures and locating jigs for repeatable assembly and repair.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:360ms">
+            <div class="part-card-top"><span class="part-code mono">P-07</span><svg aria-hidden="true"><use href="#i-sensor"></use></svg></div>
+            <h3 data-i18n="cap.p7.title">Interior &amp; trim</h3>
+            <p data-i18n="cap.p7.desc">Discontinued cabin plastics, bezels, covers and low-load trim components.</p>
+          </article>
+          <article class="part-card" data-reveal style="--delay:420ms">
+            <div class="part-card-top"><span class="part-code mono">P-08</span><svg aria-hidden="true"><use href="#i-engine"></use></svg></div>
+            <h3 data-i18n="cap.p8.title">Engine-bay parts</h3>
+            <p data-i18n="cap.p8.desc">Heat- and oil-aware covers, brackets and routing parts for non-structural use.</p>
+          </article>
+        </div>
+
+        <div class="envelope" data-reveal>
+          <div class="envelope-item">
+            <span class="mono envelope-label" data-i18n="cap.env1.label">BATCH</span>
+            <strong data-i18n="cap.env1.value">One-off to small batch</strong>
+            <p data-i18n="cap.env1.text">A single replacement part or bench stock.</p>
+          </div>
+          <div class="envelope-item">
+            <span class="mono envelope-label" data-i18n="cap.env2.label">INPUT</span>
+            <strong data-i18n="cap.env2.value">CAD optional</strong>
+            <p data-i18n="cap.env2.text">STEP, STL, drawing, photo or physical sample.</p>
+          </div>
+          <div class="envelope-item">
+            <span class="mono envelope-label" data-i18n="cap.env3.label">REVIEW</span>
+            <strong data-i18n="cap.env3.value">Fit-first</strong>
+            <p data-i18n="cap.env3.text">Geometry, material and print orientation checked first.</p>
+          </div>
+          <div class="envelope-action">
+            <p data-i18n="cap.note">Send the broken part, a clear photo with measurements, or a CAD file. We check geometry, fit and material before quoting.</p>
+            <a class="text-link" href="#quote"><span data-i18n="cap.noteLink">Start with a part</span><svg aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-examples" id="examples" aria-labelledby="examples-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-kicker">
+            <span class="section-number mono">02</span>
+            <span data-i18n="ex.kicker">Featured examples</span>
+          </div>
+          <div class="section-head-grid">
+            <h2 id="examples-title" data-i18n="ex.title">Two places 3D printing earns its keep in a workshop.</h2>
+            <p class="section-lead" data-i18n="ex.lead">Custom control knobs and color-coded metric fasteners. Both are made to order; both are examples, not a catalog limit.</p>
+          </div>
+        </header>
+
+        <article class="example-card" data-reveal>
+          <div class="example-media">
+            <div class="media-bar mono">
+              <span data-i18n="ex1.tag">EX-01 / CONTROL HARDWARE</span>
+              <span data-i18n="ex.mediaRef">REFERENCE VIEW · NOT TO SCALE</span>
+            </div>
+            <div class="media-image">
+              <img src="./assets/custom-screw-handles.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Seven red custom 3D-printed screw handles in circle, square, flower, octagon, square-round, hexagon and almond profiles, arranged on a dark technical surface." data-i18n-alt="ex1.alt">
+            </div>
+          </div>
+          <div class="example-content">
+            <div class="example-intro">
+              <span class="example-code mono" data-i18n="ex1.tag">EX-01 / CONTROL HARDWARE</span>
+              <h3 data-i18n="ex1.title">Custom screw handles</h3>
+              <p class="example-sub" data-i18n="ex1.sub">Seven profiles, sized around the hand and the shaft.</p>
+              <p data-i18n="ex1.desc">Replacement handles for machine controls, fixtures and shop equipment. Pick a profile, define the shaft interface and choose a grip finish.</p>
+            </div>
+
+            <div class="tabs" data-tabs>
+              <div class="tabs-list" role="tablist" aria-label="Custom screw handle specifications" data-i18n-aria="ex1.tablist">
+                <button type="button" class="tab" role="tab" id="ex1-tab-dim" aria-selected="true" aria-controls="ex1-panel-dim" data-i18n="ex1.tab.dim">Dimensions</button>
+                <button type="button" class="tab" role="tab" id="ex1-tab-use" aria-selected="false" aria-controls="ex1-panel-use" tabindex="-1" data-i18n="ex1.tab.use">Workshop use</button>
+                <button type="button" class="tab" role="tab" id="ex1-tab-limits" aria-selected="false" aria-controls="ex1-panel-limits" tabindex="-1" data-i18n="ex1.tab.limits">Limits</button>
+              </div>
+
+              <div class="tab-panel" id="ex1-panel-dim" role="tabpanel" aria-labelledby="ex1-tab-dim" tabindex="0">
+                <dl class="spec-list">
+                  <div class="spec-row">
+                    <dt data-i18n="ex1.dim.shapes">Shapes</dt>
+                    <dd>
+                      <span class="chip-row">
+                        <span class="chip mono" data-i18n="ex1.shape.circle">Circle</span>
+                        <span class="chip mono" data-i18n="ex1.shape.square">Square</span>
+                        <span class="chip mono" data-i18n="ex1.shape.flower">Flower</span>
+                        <span class="chip mono" data-i18n="ex1.shape.octagon">Octagon</span>
+                        <span class="chip mono" data-i18n="ex1.shape.squareRound">Square Round</span>
+                        <span class="chip mono" data-i18n="ex1.shape.hexagon">Hexagon</span>
+                        <span class="chip mono" data-i18n="ex1.shape.almond">Almond</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex1.dim.width">Width (diameter)</dt>
+                    <dd class="mono" data-i18n="ex1.dim.widthValue">17–45 mm</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex1.dim.height">Height (length)</dt>
+                    <dd>
+                      <span class="spec-stack"><span class="mono" data-i18n="ex1.height.a">5–25 mm</span><span class="spec-note" data-i18n="ex1.height.aNote">Circle · Flower · Octagon · Hexagon · Almond</span></span>
+                      <span class="spec-stack"><span class="mono" data-i18n="ex1.height.b">5–45 mm</span><span class="spec-note" data-i18n="ex1.height.bNote">Square · Square Round</span></span>
+                    </dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex1.dim.hole">Screw hole</dt>
+                    <dd data-i18n="ex1.dim.holeValue">3 mm default · customizable</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex1.dim.grip">Grip</dt>
+                    <dd data-i18n="ex1.dim.gripValue">Smooth or ribbed</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="tab-panel" id="ex1-panel-use" role="tabpanel" aria-labelledby="ex1-tab-use" tabindex="0" hidden>
+                <p class="panel-lead" data-i18n="ex1.use.body">Machine controls, jigs, fixtures, clamps, shop equipment and custom tooling where the original handle is missing, damaged or uncomfortable.</p>
+                <ul class="tech-list">
+                  <li data-i18n="ex1.use.list1">Replacement handles for lathes, mills, compressors and test benches.</li>
+                  <li data-i18n="ex1.use.list2">Custom grip profiles for production fixtures and assembly aids.</li>
+                  <li data-i18n="ex1.use.list3">One-off or small-batch sets with consistent color and finish.</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" id="ex1-panel-limits" role="tabpanel" aria-labelledby="ex1-tab-limits" tabindex="0" hidden>
+                <div class="limit-note">
+                  <svg aria-hidden="true"><use href="#i-warning"></use></svg>
+                  <p data-i18n="ex1.limits.body">Not a substitute for steel or certified hardware on high-torque, structural or safety-critical joints.</p>
+                </div>
+                <ul class="tech-list tech-list--limits">
+                  <li data-i18n="ex1.limits.list1">Shaft fit, thread and load path must be measured and checked before use.</li>
+                  <li data-i18n="ex1.limits.list2">Heat, oils and UV can change polymer properties over time.</li>
+                  <li data-i18n="ex1.limits.list3">Test the part in place before putting it into regular service.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="example-card example-card--reverse" data-reveal>
+          <div class="example-media">
+            <div class="media-bar mono">
+              <span data-i18n="ex2.tag">EX-02 / BENCH ORGANIZATION</span>
+              <span data-i18n="ex.mediaRef">REFERENCE VIEW · NOT TO SCALE</span>
+            </div>
+            <div class="media-image">
+              <img src="./assets/metric-fasteners-m3-m10.png" width="1600" height="1100" loading="lazy" decoding="async" alt="Color-coded 3D-printed metric screws, nuts and washers from M3 to M10 in eight colors on a dark workshop surface." data-i18n-alt="ex2.alt">
+            </div>
+          </div>
+          <div class="example-content">
+            <div class="example-intro">
+              <span class="example-code mono" data-i18n="ex2.tag">EX-02 / BENCH ORGANIZATION</span>
+              <h3 data-i18n="ex2.title">Color-coded metric fasteners</h3>
+              <p class="example-sub" data-i18n="ex2.sub">M3–M10 screws, nuts and washers, sorted by color.</p>
+              <p data-i18n="ex2.desc">Workshop-friendly polymer fasteners for trim, panels and non-marring assembly. Color identifies size at a glance and reduces mis-sorting at the bench.</p>
+            </div>
+
+            <div class="tabs" data-tabs>
+              <div class="tabs-list" role="tablist" aria-label="Metric fastener specifications" data-i18n-aria="ex2.tablist">
+                <button type="button" class="tab" role="tab" id="ex2-tab-dim" aria-selected="true" aria-controls="ex2-panel-dim" data-i18n="ex2.tab.dim">Dimensions</button>
+                <button type="button" class="tab" role="tab" id="ex2-tab-use" aria-selected="false" aria-controls="ex2-panel-use" tabindex="-1" data-i18n="ex2.tab.use">Workshop use</button>
+                <button type="button" class="tab" role="tab" id="ex2-tab-limits" aria-selected="false" aria-controls="ex2-panel-limits" tabindex="-1" data-i18n="ex2.tab.limits">Limits</button>
+              </div>
+
+              <div class="tab-panel" id="ex2-panel-dim" role="tabpanel" aria-labelledby="ex2-tab-dim" tabindex="0">
+                <dl class="spec-list">
+                  <div class="spec-row">
+                    <dt data-i18n="ex2.dim.types">Types</dt>
+                    <dd class="mono" data-i18n="ex2.dim.typesValue">Screws · Nuts · Washers</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex2.dim.range">Metric range</dt>
+                    <dd>
+                      <span class="chip-row">
+                        <span class="chip mono">M3</span>
+                        <span class="chip mono">M4</span>
+                        <span class="chip mono">M5</span>
+                        <span class="chip mono">M6</span>
+                        <span class="chip mono">M7</span>
+                        <span class="chip mono">M8</span>
+                        <span class="chip mono">M9</span>
+                        <span class="chip mono">M10</span>
+                      </span>
+                    </dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex2.dim.coding">Color coding</dt>
+                    <dd data-i18n="ex2.dim.codingValue">One color per size</dd>
+                  </div>
+                  <div class="spec-row">
+                    <dt data-i18n="ex2.dim.finish">Finish</dt>
+                    <dd data-i18n="ex2.dim.finishValue">Matte, color-coded</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="tab-panel" id="ex2-panel-use" role="tabpanel" aria-labelledby="ex2-tab-use" tabindex="0" hidden>
+                <p class="panel-lead" data-i18n="ex2.use.body">Interior trim, panel fitting, masking, shop jigs and non-structural assembly where a non-marring or quickly identifiable fastener helps.</p>
+                <ul class="tech-list">
+                  <li data-i18n="ex2.use.list1">Trim and panel work where a metal fastener could mark or chip.</li>
+                  <li data-i18n="ex2.use.list2">Bench sorting by size without reading every head.</li>
+                  <li data-i18n="ex2.use.list3">Jigs, fixtures and temporary assembly aids.</li>
+                </ul>
+              </div>
+
+              <div class="tab-panel" id="ex2-panel-limits" role="tabpanel" aria-labelledby="ex2-tab-limits" tabindex="0" hidden>
+                <div class="limit-note">
+                  <svg aria-hidden="true"><use href="#i-warning"></use></svg>
+                  <p data-i18n="ex2.limits.body">Do not replace steel fasteners on structural, suspension, braking, steering, restraint or high-torque joints.</p>
+                </div>
+                <ul class="tech-list tech-list--limits">
+                  <li data-i18n="ex2.limits.list1">Check thread engagement, clamp load and torque limits for the printed polymer.</li>
+                  <li data-i18n="ex2.limits.list2">Threads are printed, not cut or rolled; fit will differ from steel hardware.</li>
+                  <li data-i18n="ex2.limits.list3">Not for safety-critical use unless explicitly reviewed.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <aside class="engineering-note" data-reveal>
+          <div class="engineering-note-icon"><svg aria-hidden="true"><use href="#i-warning"></use></svg></div>
+          <div>
+            <span class="mono" data-i18n="ex.note.tag">LIMIT / NON-STRUCTURAL</span>
+            <h3 data-i18n="ex.note.title">Engineering note</h3>
+            <p data-i18n="ex.note.body">Polymer fasteners and knobs do not replace steel on structural or high-torque joints.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-materials" id="materials" aria-labelledby="materials-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-kicker">
+            <span class="section-number mono">03</span>
+            <span data-i18n="mat.kicker">Materials matrix</span>
+          </div>
+          <div class="section-head-grid">
+            <h2 id="materials-title" data-i18n="mat.title">Choose the polymer around the environment, not the color.</h2>
+            <p class="section-lead" data-i18n="mat.lead">Heat, oil, UV and impact decide the material. We confirm the final choice against the part's geometry and duty cycle.</p>
+          </div>
+        </header>
+
+        <div class="matrix-wrap" tabindex="0" role="region" aria-label="Polymer comparison table" data-i18n-aria="a11y.matrix">
+          <table class="matrix">
+            <caption class="sr-only" data-i18n="mat.tableLabel">Comparison of PETG, ASA, PA / Nylon and TPU for workshop parts</caption>
+            <thead>
+              <tr>
+                <th scope="col" data-i18n="mat.col.polymer">Polymer</th>
+                <th scope="col" data-i18n="mat.col.heat">Heat resistance</th>
+                <th scope="col" data-i18n="mat.col.oil">Oil / chemical resistance</th>
+                <th scope="col" data-i18n="mat.col.impact">Impact behaviour</th>
+                <th scope="col" data-i18n="mat.col.use">Typical garage use</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <span class="material-code mono">PETG</span>
+                  <span class="material-sub" data-i18n="mat.petg.sub">Tough general-purpose</span>
+                </th>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.petg.heat">Moderate</span></span><span class="cell-note" data-i18n="mat.petg.heatNote">Keep clear of sustained high heat.</span></td>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.petg.oil">Good</span></span><span class="cell-note" data-i18n="mat.petg.oilNote">Splashes and occasional contact.</span></td>
+                <td><span class="cell-main" data-i18n="mat.petg.impact">Tough, moderate stiffness</span></td>
+                <td><span class="cell-main" data-i18n="mat.petg.use">Interior brackets, covers, clips and shop jigs.</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="material-code mono">ASA</span>
+                  <span class="material-sub" data-i18n="mat.asa.sub">UV-stable outdoor grade</span>
+                </th>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.asa.heat">Good</span></span><span class="cell-note" data-i18n="mat.asa.heatNote">Warmer bay parts and sun exposure.</span></td>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.asa.oil">Good</span></span><span class="cell-note" data-i18n="mat.asa.oilNote">Weathering and wash resistance.</span></td>
+                <td><span class="cell-main" data-i18n="mat.asa.impact">Tough, rigid, UV-resistant</span></td>
+                <td><span class="cell-main" data-i18n="mat.asa.use">Exterior trim, sun-exposed covers, bay brackets.</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="material-code mono">PA / Nylon</span>
+                  <span class="material-sub" data-i18n="mat.pa.sub">Tough and wear-resistant</span>
+                </th>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.pa.heat">Good</span></span><span class="cell-note" data-i18n="mat.pa.heatNote">Check sustained temperature and moisture.</span></td>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.pa.oil">Very good</span></span><span class="cell-note" data-i18n="mat.pa.oilNote">Oils, fuels and greases.</span></td>
+                <td><span class="cell-main" data-i18n="mat.pa.impact">High toughness, wear-resistant</span></td>
+                <td><span class="cell-main" data-i18n="mat.pa.use">Bay brackets, clips, bushings, cable guides.</span></td>
+              </tr>
+              <tr>
+                <th scope="row">
+                  <span class="material-code mono">TPU</span>
+                  <span class="material-sub" data-i18n="mat.tpu.sub">Flexible and abrasion-resistant</span>
+                </th>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.tpu.heat">Moderate</span></span><span class="cell-note" data-i18n="mat.tpu.heatNote">Flexible parts, keep away from hot surfaces.</span></td>
+                <td><span class="rating"><span class="rating-dot"></span><span data-i18n="mat.tpu.oil">Good</span></span><span class="cell-note" data-i18n="mat.tpu.oilNote">Seals, boots and guards.</span></td>
+                <td><span class="cell-main" data-i18n="mat.tpu.impact">Elastic, abrasion-resistant</span></td>
+                <td><span class="cell-main" data-i18n="mat.tpu.use">Gaskets, boots, bumpers, non-marring pads.</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="matrix-foot">
+          <span class="mono" data-i18n="mat.legend">INDICATIVE SHOP GUIDANCE / NOT A CERTIFIED DATASHEET</span>
+          <p data-i18n="mat.note">Material choice depends on geometry, load, heat and chemical exposure. Final suitability is confirmed during review. No certified structural or safety-critical use.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-kicker">
+            <span class="section-number mono">04</span>
+            <span data-i18n="process.kicker">Workflow</span>
+          </div>
+          <div class="section-head-grid">
+            <h2 id="process-title" data-i18n="process.title">Three steps from broken part to bench-ready replacement.</h2>
+            <p class="section-lead" data-i18n="process.lead">No long onboarding. Start with what you have.</p>
+          </div>
+        </header>
+
+        <ol class="process-grid">
+          <li class="process-step" data-reveal style="--delay:0ms">
+            <div class="process-top"><span class="process-number mono" data-i18n="process.step1.tag">01 / INTAKE</span><span class="process-marker" aria-hidden="true"></span></div>
+            <h3 data-i18n="process.step1.title">Send CAD, drawing, or the broken part</h3>
+            <p data-i18n="process.step1.text">Share an STL/STEP, a photo with measurements, or drop off the sample. Tell us the vehicle, machine or assembly it belongs to.</p>
+          </li>
+          <li class="process-step" data-reveal style="--delay:100ms">
+            <div class="process-top"><span class="process-number mono" data-i18n="process.step2.tag">02 / REVIEW</span><span class="process-marker" aria-hidden="true"></span></div>
+            <h3 data-i18n="process.step2.title">Material &amp; geometry check</h3>
+            <p data-i18n="process.step2.text">We review fits, loads, heat and chemical exposure, then recommend a polymer and print orientation. You approve the quote before production.</p>
+          </li>
+          <li class="process-step" data-reveal style="--delay:200ms">
+            <div class="process-top"><span class="process-number mono" data-i18n="process.step3.tag">03 / DELIVERY</span><span class="process-marker" aria-hidden="true"></span></div>
+            <h3 data-i18n="process.step3.title">Print, inspect, ship or local pickup</h3>
+            <p data-i18n="process.step3.text">The part is printed, checked against critical dimensions and handed over. Files can be sent by email or WhatsApp before or after the form.</p>
+          </li>
+        </ol>
+
+        <div class="process-cta" data-reveal>
+          <div>
+            <h3 data-i18n="process.ctaTitle">Have the part on the bench?</h3>
+            <p data-i18n="process.ctaText">Start with a photo and a few critical dimensions. No minimum order.</p>
+          </div>
+          <a class="button button-primary" href="#quote">
+            <span data-i18n="process.ctaButton">Start a quote request</span>
+            <svg aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="quote" aria-labelledby="quote-title">
+      <div class="container quote-layout">
+        <div class="quote-copy">
+          <div class="section-kicker">
+            <span class="section-number mono">05</span>
+            <span data-i18n="quote.kicker">Request a quote</span>
+          </div>
+          <h2 id="quote-title" data-i18n="quote.title">Send the part details. We'll tell you if it can be printed.</h2>
+          <p class="quote-lead" data-i18n="quote.lead">No upload on this page. Submit the form and attach STL, STEP, 3MF, JPG, PNG or PDF files directly to the email or WhatsApp draft.</p>
+
+          <div class="direct-card">
+            <span class="mono direct-label" data-i18n="quote.direct.label">DIRECT CHANNEL</span>
+            <div class="direct-card-head">
+              <span class="direct-icon"><svg aria-hidden="true"><use href="#i-whatsapp"></use></svg></span>
+              <div>
+                <h3 data-i18n="quote.direct.title">WhatsApp the workshop</h3>
+                <p data-i18n="quote.direct.text">Fastest for photos, dimensions and a quick feasibility check.</p>
+              </div>
+            </div>
+            <a class="direct-link" href="https://wa.me/393520443750" target="_blank" rel="noopener" data-whatsapp>
+              <span data-i18n="quote.direct.link">Chat on WhatsApp</span>
+              <svg aria-hidden="true"><use href="#i-external"></use></svg>
+            </a>
+            <div class="direct-meta">
+              <span class="mono">+39 352 044 3750</span>
+              <span data-i18n="quote.direct.location">Villasanta (MB) · local pickup by appointment</span>
+              <span data-i18n="quote.direct.response">Replies in EN / IT / ES</span>
+            </div>
+          </div>
+
+          <div class="file-protocol">
+            <span class="mono" data-i18n="quote.fileProtocolLabel">FILE PROTOCOL</span>
+            <p data-i18n="quote.fileProtocol">Files are not uploaded here. After submitting, attach them to the generated email or WhatsApp message. Accepted references: STL, STEP, 3MF, JPG, PNG, PDF.</p>
+          </div>
+        </div>
+
+        <div class="quote-card">
+          <div class="quote-card-head">
+            <span class="mono" data-i18n="quote.form.head">RFQ // CUSTOM PART</span>
+            <span class="mono">EN · IT · ES</span>
+          </div>
+
+          <form id="quoteForm" class="quote-form" action="[FORMSPREE_URL]" method="POST" novalidate>
+            <input type="hidden" name="_subject" id="formSubject" value="New quote request — Luar3dLab">
+            <input type="hidden" name="_language" id="formLanguage" value="en">
+            <input class="hp-field" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="workshopName"><span data-i18n="form.label.workshop">Workshop / company</span><span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="workshopName" name="workshop" type="text" autocomplete="organization" required placeholder="e.g. Rossi Autofficina" data-i18n-placeholder="form.placeholder.workshop" aria-describedby="workshopNameError">
+                <span class="field-error" id="workshopNameError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="contact"><span data-i18n="form.label.contact">Email or WhatsApp</span><span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="contact" name="contact" type="text" autocomplete="email" inputmode="text" required placeholder="name@workshop.it or +39..." data-i18n-placeholder="form.placeholder.contact" aria-describedby="contactError">
+                <span class="field-error" id="contactError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="partSource"><span data-i18n="form.label.source">Part source</span><span class="req" aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select class="select" id="partSource" name="source" required aria-describedby="partSourceError">
+                    <option value="" data-i18n="form.source.placeholder">Select one</option>
+                    <option value="cad" data-i18n="form.source.cad">STL / STEP file</option>
+                    <option value="photo" data-i18n="form.source.photo">Photo + measurements</option>
+                    <option value="sample" data-i18n="form.source.sample">Physical sample</option>
+                  </select>
+                </div>
+                <span class="field-error" id="partSourceError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="quantity"><span data-i18n="form.label.quantity">Quantity</span><span class="req" aria-hidden="true">*</span></label>
+                <input class="input" id="quantity" name="quantity" type="number" min="1" max="9999" step="1" inputmode="numeric" required placeholder="1" data-i18n-placeholder="form.placeholder.quantity" aria-describedby="quantityHint quantityError">
+                <span class="field-hint" id="quantityHint" data-i18n="form.hint.quantity">No minimum order.</span>
+                <span class="field-error" id="quantityError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="environment"><span data-i18n="form.label.environment">Operating environment</span><span class="req" aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select class="select" id="environment" name="environment" required aria-describedby="environmentError">
+                    <option value="" data-i18n="form.env.placeholder">Select one</option>
+                    <option value="cabin" data-i18n="form.env.cabin">Cabin / interior</option>
+                    <option value="hood" data-i18n="form.env.hood">Under-hood</option>
+                    <option value="jig" data-i18n="form.env.jig">Shop jig / fixture</option>
+                    <option value="other" data-i18n="form.env.other">Other / not sure</option>
+                  </select>
+                </div>
+                <span class="field-error" id="environmentError" aria-live="polite"></span>
+              </div>
+
+              <div class="field">
+                <label for="fileRef"><span data-i18n="form.label.fileRef">File reference</span><span class="optional" data-i18n="form.optional">Optional</span></label>
+                <input class="input" id="fileRef" name="fileReference" type="text" placeholder="e.g. bracket_v2.step · 4 photos" data-i18n-placeholder="form.placeholder.fileRef" aria-describedby="fileRefHint">
+                <span class="field-hint" id="fileRefHint" data-i18n="form.hint.fileRef">Accepted: STL, STEP, 3MF, JPG, PNG, PDF. Attach after submitting.</span>
+              </div>
+
+              <div class="field field--full">
+                <label for="notes"><span data-i18n="form.label.notes">Part notes</span><span class="optional" data-i18n="form.optional">Optional</span></label>
+                <textarea class="textarea" id="notes" name="notes" rows="4" placeholder="Vehicle, machine, fit issues, load, temperature, original material..." data-i18n-placeholder="form.placeholder.notes"></textarea>
+              </div>
+
+              <div class="field field--full checkbox-field">
+                <input type="checkbox" id="consent" name="consent" value="yes" required aria-describedby="consentError">
+                <label for="consent" data-i18n="form.label.consent">I understand polymer parts are not structural equivalents to steel, and files must be attached to the email/WhatsApp draft.</label>
+                <span class="field-error" id="consentError" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <p class="form-req-note mono" data-i18n="quote.form.reqNote">* Required fields</p>
+              <button class="button button-primary form-submit" id="formSubmit" type="submit">
+                <span class="submit-label" data-i18n="form.submit">Request a quote</span>
+                <svg aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+            <p class="form-footnote" data-i18n="form.footnote">No file uploads on this static page. Attach files to the email or WhatsApp draft.</p>
+            <p class="form-status sr-only" id="formStatus" aria-live="polite"></p>
+          </form>
+
+          <div class="form-fallback" id="formFallback" hidden tabindex="-1">
+            <div class="form-fallback-head">
+              <span class="fallback-icon"><svg aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <div>
+                <h3 id="formFallbackTitle" data-i18n="form.fallback.title">Your request is ready</h3>
+                <p id="formFallbackLead" data-i18n="form.fallback.lead">This static site cannot send email by itself. Open a draft, attach your files and send it.</p>
+              </div>
+            </div>
+            <div class="draft-actions">
+              <a class="button button-primary" id="draftEmail" href="mailto:">
+                <svg aria-hidden="true"><use href="#i-mail"></use></svg>
+                <span data-i18n="form.fallback.email">Open email draft</span>
+              </a>
+              <a class="button button-outline" id="draftWhatsapp" href="https://wa.me/393520443750" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+                <span data-i18n="form.fallback.whatsapp">Open WhatsApp draft</span>
+              </a>
+              <button class="button button-quiet" id="copySummary" type="button">
+                <svg aria-hidden="true"><use href="#i-copy"></use></svg>
+                <span class="copy-label" data-i18n="form.fallback.copy">Copy summary</span>
+              </button>
+            </div>
+            <p class="fallback-warning"><svg aria-hidden="true"><use href="#i-warning"></use></svg><span data-i18n="form.fallback.attach">Attach STL, STEP, 3MF, JPG, PNG or PDF files before sending.</span></p>
+            <span class="mono summary-label" data-i18n="form.fallback.previewLabel">QUOTE SUMMARY</span>
+            <pre class="summary-preview" id="summaryPreview"></pre>
+            <p class="fallback-message" id="fallbackMessage" aria-live="polite"></p>
+          </div>
+
+          <div class="form-success" id="formSuccess" hidden tabindex="-1">
+            <span class="success-icon"><svg aria-hidden="true"><use href="#i-check"></use></svg></span>
+            <h3 data-i18n="form.success.title">Request received</h3>
+            <p data-i18n="form.success.text">We have your request. Send STL/STEP files or photos by email or WhatsApp if you have not already.</p>
+            <button class="button button-outline" id="sendAnother" type="button" data-i18n="form.success.again">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Luar3dLab — back to top" data-i18n-aria="a11y.brandHome">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 34 34" fill="none">
+                <path d="M17 3.5 29 10.5v13L17 30.5 5 23.5v-13L17 3.5Z" stroke="currentColor" stroke-width="1.2" opacity=".55"/>
+                <path d="M17 3.5v13l12 7M17 16.5l-12 7M17 16.5v14" stroke="#E03131" stroke-width="1.3"/>
+                <circle cx="17" cy="16.5" r="1.8" fill="#E03131"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Luar<span>3d</span>Lab</span>
+              <span class="brand-sub" data-i18n="brand.division">Tech division</span>
+            </span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">Custom polymer parts for workshops that need a fix, not a catalog.</p>
+          <div class="footer-contact">
+            <a href="https://wa.me/393520443750" target="_blank" rel="noopener" data-whatsapp>
+              <svg aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              <span>+39 352 044 3750</span>
+            </a>
+            <span class="footer-location"><span class="status-dot status-dot--small" aria-hidden="true"></span><span data-i18n="footer.location">Villasanta (MB), Italy</span></span>
+          </div>
+        </div>
+
+        <nav class="footer-col" aria-label="Footer" data-i18n-aria="a11y.footerNav">
+          <h3 data-i18n="footer.nav">Navigate</h3>
+          <a href="#capabilities" data-i18n="footer.capabilities">Capabilities</a>
+          <a href="#examples" data-i18n="footer.examples">Examples</a>
+          <a href="#process" data-i18n="footer.process">Process</a>
+          <a href="#quote" data-i18n="footer.quote">Quote</a>
+        </nav>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.contactTitle">Contact</h3>
+          <a href="https://wa.me/393520443750" target="_blank" rel="noopener" data-whatsapp data-i18n="footer.whatsapp">WhatsApp +39 352 044 3750</a>
+          <span data-i18n="footer.pickup">Local pickup by appointment</span>
+          <span data-i18n="footer.response">Replies in EN / IT / ES</span>
+        </div>
+
+        <div class="footer-col">
+          <h3 data-i18n="footer.language">Language</h3>
+          <div class="lang-switcher" data-lang-switcher role="group" aria-label="Language" data-i18n-aria="a11y.langGroup">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" aria-label="English" data-i18n-aria="lang.en">EN</button>
+            <button type="button" class="lang-btn" data-lang="it" aria-pressed="false" aria-label="Italiano" data-i18n-aria="lang.it">IT</button>
+            <button type="button" class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español" data-i18n-aria="lang.es">ES</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-disclaimer">
+        <span class="mono" data-i18n="footer.disclaimerLabel">NOTICE // NON-STRUCTURAL POLYMER</span>
+        <p data-i18n="footer.disclaimer">Polymer parts are not structural equivalents to steel or OEM safety components. Unless explicitly reviewed, Luar3dLab parts are intended for non-structural, low-to-moderate load applications. Verify fit and function before road use.</p>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Luar3dLab. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <p class="mono" data-i18n="footer.bottomNote">STATIC BUILD · NO COOKIES · EN / IT / ES</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="translation-warning" id="translationWarning" role="status" hidden>
+    <span>Translations could not be loaded. The site remains in English; refresh the page or check the connection.</span>
+    <button type="button" aria-label="Dismiss">×</button>
+  </div>
+</body>
+</html>
